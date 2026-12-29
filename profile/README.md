@@ -10,7 +10,7 @@ I'm Michii, a full-stack developer from the United Kingdom. </br>I have over a d
 - Git
 
 ## AI Usage
-I am quite against the use of agentic coding, the projects I upload publicly to GitHub are human-made with little to no AI help. I create things to learn more, and improve my overall knowledge, which you don't get with AI doing the work for you. I use AI for help, when platforms like StackOverflow can't provide the answer. </br>Overall, I don't mind AI generated software/websites (as long as the code and security has been reviewed by real people), I just don't prefer it over human-made stuff.
+I am personally quite against the use of agentic coding for my own projects, the projects I upload publicly to GitHub are human-made with little to no AI help. I create things to learn more, and improve my overall knowledge, which you don't get with AI doing the work for you. I use AI for help, when platforms like StackOverflow can't provide the answer. </br>Overall, I don't mind AI generated software/websites (as long as the code and security has been reviewed by real people), I just don't prefer it over human-made stuff.
 
 ## Contact
 ```
