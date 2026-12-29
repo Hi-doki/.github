@@ -1,6 +1,6 @@
 # Welcome to my GitHub page
 
-I'm Michii, a full-stack developer from the United Kingdom. </br>I have over a decade in experience with computers, 7 years of experience in software programming (specifically in C#, python and Java), </br>2 years of experience in full-stack web development.
+I'm Michii, a full-stack developer from the United Kingdom. </br>I have over a decade in experience with computers, 7 years of experience in software programming (specifically in C#, Python and Java), </br>2 years of experience in full-stack development.
 
 ## Tools I use the most
 - Visual Studio Code (pretty much for everything I do)
