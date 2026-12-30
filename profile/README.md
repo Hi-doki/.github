@@ -15,7 +15,7 @@ I am personally quite against the use of agentic coding for my own projects, the
 ## Contact
 ```
 Email: michii@nekos.ca
-Twitter: https://x.com/koranya_
+Twitter: https://x.com/michii
 osu!: https://osu.ppy.sh/users/35111373
 ```
 
